@@ -1,0 +1,149 @@
+{
+  "version": "scene-v2",
+  "concept": "Subway Surfers stylized readability & curved world + Wuhan arch tunnel lights & Yangtze night neon",
+  "sky": {
+    "zenith": "#170D33",
+    "mid": "#46185C",
+    "horizon": "#E85C74",
+    "horizonWarmGlow": "#FF9E5E"
+  },
+  "fog": {
+    "streetColor": "#241445",
+    "streetDensity": 0.0095,
+    "bridgeColor": "#1B123A",
+    "bridgeDensity": 0.0085,
+    "tunnelColor": "#0B0C1D",
+    "tunnelDensity": 0.016,
+    "tunnelExitBloom": "#FFD584"
+  },
+  "lighting": {
+    "hemiSky": "#B884FF",
+    "hemiGround": "#241B3B",
+    "hemiIntensity": 0.95,
+    "dirSun": "#FFD7A8",
+    "dirIntensity": 1.15,
+    "tunnelStripEmissive": "#FFE6B0",
+    "tunnelLightCone": "#FFCC70"
+  },
+  "track": {
+    "ballast": "#1E1933",
+    "sleeper": "#2F2342",
+    "railMetal": "#7380AD",
+    "gantrySteel": "#262244",
+    "signalHousing": "#151526",
+    "signalRed": "#FF3B5C",
+    "signalGreen": "#34F585",
+    "bunting": [
+      "#FF3B6B",
+      "#FFCA3A",
+      "#00E5FF",
+      "#6BFF5E",
+      "#B56BFF"
+    ]
+  },
+  "trains": {
+    "bodyIndigo": "#383263",
+    "roofIndigo": "#5A5291",
+    "bodyLine2Plum": "#8E285C",
+    "roofLine2Plum": "#BF4B85",
+    "windowEmissive": "#FFD65E",
+    "headlightEmissive": "#FFF0B3",
+    "rampYellow": "#F7B32B",
+    "rampHighlight": "#FFE066",
+    "rampEdgeTeal": "#184659"
+  },
+  "obstacles": {
+    "barrierRed": "#FF2E54",
+    "barrierWhite": "#F4F6FF",
+    "hazardYellow": "#FFD036"
+  },
+  "collectibles": {
+    "auraGold": "#FFE169",
+    "chopstickGold": "#FFC947",
+    "contrastNote": "Cool indigo/plum track & #0C0E20 tunnel walls maximize contrast for warm gold/orange/red Wuhan food GLBs (reganmian, mianwo, doupi, crayfish)."
+  },
+  "neonAccents": {
+    "cyan": "#00F0FF",
+    "magenta": "#FF2E93",
+    "amber": "#FFBE3B",
+    "lime": "#5EFF6B",
+    "crimson": "#FF3355",
+    "line2Pink": "#E84388"
+  },
+  "textures": {
+    "tunnelGraffiti": [
+      {
+        "file": "tunnel_graffiti_guozao.png",
+        "size": [
+          1024,
+          512
+        ],
+        "seamlessX": true,
+        "transparent": false,
+        "usage": "Tunnel inner wall (WrapS=RepeatWrapping, Repeat=(2,1) or (3,1)); use as both map and emissiveMap with emissive=#ffffff, emissiveIntensity=0.85"
+      },
+      {
+        "file": "tunnel_graffiti_yellow_crane.png",
+        "size": [
+          1024,
+          512
+        ],
+        "seamlessX": true,
+        "transparent": false,
+        "usage": "Tunnel inner wall (WrapS=RepeatWrapping); alternates with guozao/dialect per tunnel segment"
+      },
+      {
+        "file": "tunnel_graffiti_dialect.png",
+        "size": [
+          1024,
+          512
+        ],
+        "seamlessX": true,
+        "transparent": false,
+        "usage": "Tunnel inner wall (WrapS=RepeatWrapping); Wuhan dialect neon graffiti wall"
+      }
+    ],
+    "neonSigns": [
+      {
+        "file": "sign_hubuxiang.png",
+        "size": [
+          512,
+          1024
+        ],
+        "aspect": "1:2 vertical",
+        "transparent": true,
+        "usage": "Street & bridge side hanging vertical signboard (MeshBasicMaterial or emissive PlaneGeometry, transparent=true, depthWrite=false)"
+      },
+      {
+        "file": "sign_jianghanlu.png",
+        "size": [
+          1024,
+          512
+        ],
+        "aspect": "2:1 horizontal",
+        "transparent": true,
+        "usage": "Overhead gantry or street facade horizontal neon signboard"
+      },
+      {
+        "file": "sign_line2.png",
+        "size": [
+          1024,
+          512
+        ],
+        "aspect": "2:1 horizontal",
+        "transparent": true,
+        "usage": "Metro station / tunnel portal / bridge overhead Line 2 signboard"
+      },
+      {
+        "file": "sign_reganmian_24h.png",
+        "size": [
+          512,
+          1024
+        ],
+        "aspect": "1:2 vertical",
+        "transparent": true,
+        "usage": "Street side night-market vertical neon signboard"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>武汉跑酷</title>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="hud" class="hidden">
+      <div class="hud-left">
+        <div>距离 <strong id="dist">0 m</strong></div>
+        <div>分数 <span id="score">0</span> · 美食 <span id="coins">0</span> · 连击 <span id="combo">x1</span></div>
+        <div id="stage">蛇山 · 黄鹤楼</div>
+        <div id="chase"><div id="chase-fill"></div></div>
+        <div class="bars">
+          <div class="bar" data-label="热干面"><i id="bar-noodle"></i></div>
+          <div class="bar" data-label="豆皮"><i id="bar-doupi"></i></div>
+          <div class="bar" data-label="大筷子夹菜"><i id="bar-magnet"></i></div>
+        </div>
+      </div>
+    </div>
+    <div id="checkin" class="hidden"></div>
+    <div id="toast" class="hidden"></div>
+    <div id="turn" class="hidden" role="status">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 28 28 6v13h16c9 0 16 7 16 16v23H44V39c0-2-1-3-3-3H28v14z" /></svg>
+      <div class="turn-text"><strong id="turn-label"></strong><span id="turn-keys"></span><i id="turn-bar"></i></div>
+    </div>
+    <div id="floats"></div>
+    <div id="catch-bubble" class="hidden" role="status"></div>
+    <button id="mute" type="button">音效：开</button>
+    <button id="btn-pause" type="button">暂停</button>
+
+    <div id="menu" class="panel">
+      <div class="card">
+        <h1>武汉跑酷</h1>
+        <p>从蛇山黄鹤楼跑过户部巷和江汉路霓虹牌坊，再登上武汉长江大桥。热干面大婶可是会追上来的。</p>
+        <p>最高分 <span id="best-menu">0</span></p>
+        <div id="preload" role="status" aria-live="polite">
+          <span id="preload-text">正在加载 3D 模型... 0%</span>
+          <i id="preload-bar"><b id="preload-fill"></b></i>
+        </div>
+        <div>
+          <button id="btn-start" class="primary" type="button" disabled>从 0m 开始挑战</button>
+          <button id="btn-bridge" class="gold" type="button" disabled>体验长江大桥夜景</button>
+        </div>
+        <p>电脑：A/D 或 ←/→ 变道转弯，W/↑/空格 跳跃，S/↓ 滑铲，P/Esc 暂停<br />手机：上下左右滑动</p>
+      </div>
+    </div>
+
+    <div id="pause" class="panel hidden">
+      <div class="card">
+        <h2>已暂停</h2>
+        <button id="btn-resume" class="primary" type="button">继续跑</button>
+        <button id="btn-pause-bridge" class="gold" type="button" disabled>体验长江大桥夜景</button>
+        <button id="btn-quit" class="ghost" type="button">回到菜单</button>
+      </div>
+    </div>
+
+    <div id="over" class="panel hidden">
+      <div class="card">
+        <h2>这趟还没跑完</h2>
+        <p id="over-reason"></p>
+        <p>本局分数 <span id="over-score">0</span> · 最高分 <span id="best-over">0</span></p>
+        <button id="btn-retry" class="primary" type="button" disabled>再来一局</button>
+        <button id="btn-over-bridge" class="gold" type="button" disabled>体验长江大桥夜景</button>
+        <button id="btn-menu" class="ghost" type="button">回到菜单</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
